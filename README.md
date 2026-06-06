@@ -7,9 +7,9 @@ Analyse des Dépenses de Santé en France (2010-2024)
 Entre 2010 et 2024, les dépenses de santé en France ont connu une transformation profonde, accélérée par la crise du COVID-19. Ce projet analyse l'évolution des dépenses par poste de soins et par financeur (État, Sécurité Sociale, Ménages, Organismes Complémentaires) à partir des données officielles de la DREES.
 
 Objectifs:
--Comprendre qui finance le système de santé français et dans quelles proportions.
--Savoir quelles sont les spécialités qui ont le plus progressé sur 14 ans.
--Quel a été l’impact de la crise du COVID sur le financement public?
+1.Comprendre qui finance le système de santé français et dans quelles proportions.
+2.Savoir quelles sont les spécialités qui ont le plus progressé sur 14 ans.
+3.Quel a été l’impact de la crise du COVID sur le financement public?
 
 2. Stack technique
 Python, DuckDB : Chargement, exploration et requêtes SQL analytiques
