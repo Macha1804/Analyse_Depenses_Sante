@@ -36,7 +36,10 @@ Spécialité la moins dynamique : Médicaments en ambulatoire (+9,1%)
 
 
 5. Insights & Analyse Business
-Une croissance structurelle accélérée par le COVID Les dépenses de santé ont progressé de +49% entre 2010 et 2024, avec un bond majeur après 2021. Cette hausse reflète à la fois le vieillissement de la population et les investissements liés à la crise sanitaire.
-La Sécurité Sociale, pilier incontournable mais sous pression 76% des dépenses sont financées par la Sécurité Sociale — un niveau stable sur 14 ans. Cependant, en période de crise, l'État se substitue partiellement à la Sécu : son intervention a bondi de +39% en 2020 avant de retomber dès 2022. Cela soulève des questions sur la pérennité du financement public en cas de crise répétée.
-Les dispositifs médicaux, la réforme la plus impactante Avec +75,1% de progression entre 2010 et 2024, les dispositifs médicaux sont la spécialité qui a le plus évolué — bien au-dessus de la moyenne (+49%). Cela traduit une meilleure prise en charge et un accès élargi aux équipements de santé.
-Les médicaments ambulatoires : un succès de politique publique À seulement +9,1%, les médicaments en ambulatoire affichent la progression la plus faible. Loin d'être un signal négatif, cela reflète l'efficacité des politiques de maîtrise des prescriptions, du développement des génériques et des campagnes de sensibilisation aux antibiotiques.
+=> Une croissance structurelle accélérée par le COVID Les dépenses de santé ont progressé de +49% entre 2010 et 2024, avec un bond majeur après 2021. Cette hausse reflète à la fois le vieillissement de la population et les investissements liés à la crise sanitaire.
+
+=>La Sécurité Sociale, pilier incontournable mais sous pression 76% des dépenses sont financées par la Sécurité Sociale — un niveau stable sur 14 ans. Cependant, en période de crise, l'État se substitue partiellement à la Sécu : son intervention a bondi de +39% en 2020 avant de retomber dès 2022. Cela soulève des questions sur la pérennité du financement public en cas de crise répétée.
+
+=> Les dispositifs médicaux, la réforme la plus impactante Avec +75,1% de progression entre 2010 et 2024, les dispositifs médicaux sont la spécialité qui a le plus évolué — bien au-dessus de la moyenne (+49%). Cela traduit une meilleure prise en charge et un accès élargi aux équipements de santé.
+
+=> Les médicaments ambulatoires : un succès de politique publique À seulement +9,1%, les médicaments en ambulatoire affichent la progression la plus faible. Loin d'être un signal négatif, cela reflète l'efficacité des politiques de maîtrise des prescriptions, du développement des génériques et des campagnes de sensibilisation aux antibiotiques.
